@@ -1,0 +1,15 @@
+//Add your Sass here
+body {
+	margin-top: 50px;
+}
+
+//BFF loading and error messages
+.page-load {
+  position: absolute;
+  top: 10px;
+  left: calc(50% - 100px);
+  z-index: 9999;
+}
+.page-load.page-error {
+  top: calc(50% - 20px);
+}w

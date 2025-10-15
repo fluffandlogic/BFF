@@ -1,0 +1,30 @@
+{
+  "name": "BFF",
+  "version": "0.2.0",
+  "authors": [
+    "Sherif Tariq <sherift@slalom.com>"
+  ],
+  "description": "Barebones Functional Framework: a rapid prototyping framework",
+  "main": "index.html",
+  "keywords": [
+    "wireframe",
+    "rapid",
+    "prototype"
+  ],
+  "license": "Slalom",
+  "homepage": "http://www.slalom.com",
+  "private": true,
+  "ignore": [
+    "**/.*",
+    "node_modules",
+    "bower_components",
+    "test",
+    "tests"
+  ],
+  "dependencies": {
+    "bootstrap": "~3.2.x",
+    "fontawesome": "~4.x",
+    "angular": "~1.2.x",
+    "angular-route" : "~1.2.x"
+  }
+}

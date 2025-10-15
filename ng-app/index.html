@@ -1,0 +1,46 @@
+<!DOCTYPE html >
+<html ng-app="app">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <link rel="shortcut icon" href="images/favicon.png">
+
+    <!-- Bootstrap core CSS -->
+    <link rel="stylesheet" href="../libs/bootstrap/dist/css/bootstrap.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="../libs/fontawesome/css/font-awesome.css" />
+
+    <!-- Custom styles for this template -->
+    <link href="../css/main.css" rel="stylesheet" />
+
+    <!-- JavaScript libraries. jQuery MUST APPEAR FIRST!!! -->
+    <script src="../libs/jquery/dist/jquery.js"></script>
+    <script src="../libs/bootstrap/dist/js/bootstrap.js"></script>
+
+    <!-- Angular -->
+    <script src="../libs/angular/angular.js"></script>
+    <script src="../libs/angular-route/angular-route.js"></script>
+
+    <script src="app/app.js"></script>
+    <script src="app/routes.js"></script>
+
+    <script src="shared/nav/navDirective.js"></script>
+    <script src="home/homeCtrl.js"></script>
+    <script src="about/aboutCtrl.js"></script>
+    <script src="contact/contactCtrl.js"></script>
+
+  <title>Simple Angular App</title>
+</head>
+
+<body ng-controller="homeCtrl">
+
+
+    <div class="ng-view"></div>
+
+
+</body>
+
+</html>

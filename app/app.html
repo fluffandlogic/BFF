@@ -1,0 +1,13 @@
+<div class="container">
+  <h1>Hello</h1>
+  <p>This is your app</p>
+  <div class="bff-include" data-src="shared/test.html" data-event="TestLoaded"></div>
+
+</div>
+
+  <script>
+    $('.bff-include').on('TestLoaded', function() {
+
+      alert('Shared component loaded');
+    })
+  </script>

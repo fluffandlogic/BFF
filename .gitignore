@@ -1,0 +1,9 @@
+.bower-cache/*
+.bower-registry/*
+.bower-tmp/*
+libs/*
+.idea/*
+node_modules/*
+.sass-cache/*
+
+
